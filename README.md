@@ -2,6 +2,9 @@
 
 A high-fidelity, responsive prototype for a workplace matcha machine business. **Nagi One** replaces the office coffee machine with barista-grade matcha, positioned around calmer focus, a steadier lift than coffee, and everyday productivity. Plans bundle the machine, matcha, installation and service.
 
+**Live preview:** [nagi-matcha-prototype.onrender.com](https://nagi-matcha-prototype.onrender.com)  
+**Source:** [github.com/tomtad876/nagi-matcha-prototype](https://github.com/tomtad876/nagi-matcha-prototype)
+
 ![Nagi desktop hero](preview/desktop-hero.png)
 
 ## Run it
