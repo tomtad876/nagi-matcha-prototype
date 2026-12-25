@@ -1,0 +1,1147 @@
+<!doctype html>
+<html lang="en" data-finish="oat">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nagi — Calm focus, on tap. | The workplace matcha machine</title>
+  <meta name="description" content="Meet Nagi One: the countertop matcha machine that replaces the 3pm coffee run with a steadier, sharper lift. Ceremonial-grade matcha, whisked fresh in 20 seconds. Machine, matcha and service from $349/mo.">
+  <meta name="theme-color" content="#12291F">
+  <meta property="og:title" content="Nagi — Calm focus, on tap.">
+  <meta property="og:description" content="The workplace matcha machine. A steadier, sharper lift than coffee — whisked fresh in 20 seconds.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================================
+       SVG SPRITE — Nagi One concept render + UI icons
+       ============================================================ -->
+  <svg class="svg-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="g-body" x1="0" y1="0" x2="0.9" y2="1">
+        <stop offset="0" stop-color="var(--m-hi)"/>
+        <stop offset="0.52" stop-color="var(--m-mid)"/>
+        <stop offset="1" stop-color="var(--m-lo)"/>
+      </linearGradient>
+      <linearGradient id="g-can" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="var(--m-can-hi)"/>
+        <stop offset="0.45" stop-color="var(--m-can-mid)"/>
+        <stop offset="1" stop-color="var(--m-can-lo)"/>
+      </linearGradient>
+      <linearGradient id="g-metal" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="var(--m-metal-lo)"/>
+        <stop offset="0.22" stop-color="var(--m-metal-hi)"/>
+        <stop offset="0.55" stop-color="var(--m-metal-mid)"/>
+        <stop offset="0.8" stop-color="var(--m-metal-hi)"/>
+        <stop offset="1" stop-color="var(--m-metal-lo)"/>
+      </linearGradient>
+      <linearGradient id="g-niche" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="var(--m-niche-hi)"/>
+        <stop offset="1" stop-color="var(--m-niche-lo)"/>
+      </linearGradient>
+      <radialGradient id="g-matcha" cx="0.42" cy="0.32" r="0.8">
+        <stop offset="0" stop-color="#e6f3a4"/>
+        <stop offset="0.32" stop-color="#b9d960"/>
+        <stop offset="0.72" stop-color="#88ad39"/>
+        <stop offset="1" stop-color="#658a23"/>
+      </radialGradient>
+      <linearGradient id="g-bowl" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="var(--m-bowl-lo)"/>
+        <stop offset="0.24" stop-color="var(--m-bowl-hi)"/>
+        <stop offset="0.6" stop-color="var(--m-bowl-mid)"/>
+        <stop offset="1" stop-color="var(--m-bowl-lo)"/>
+      </linearGradient>
+      <filter id="f-blur" x="-30%" y="-120%" width="160%" height="340%">
+        <feGaussianBlur stdDeviation="13"/>
+      </filter>
+      <filter id="f-shadow" x="-35%" y="-35%" width="170%" height="190%">
+        <feDropShadow dx="0" dy="11" stdDeviation="10" flood-color="#071710" flood-opacity="0.24"/>
+      </filter>
+
+      <!-- Nagi One concept render -->
+      <symbol id="nagi-one" viewBox="0 0 760 720">
+        <!-- ground shadow -->
+        <ellipse cx="384" cy="668" rx="250" ry="27" fill="#0b1d15" opacity="0.2" filter="url(#f-blur)"/>
+
+        <!-- back trim (peeks out right and bottom) -->
+        <rect x="174" y="150" width="436" height="516" rx="54" fill="var(--m-side)"/>
+        <rect x="174" y="150" width="436" height="516" rx="54" fill="none" stroke="#000" stroke-opacity="0.12" stroke-width="1.5"/>
+
+        <!-- feet -->
+        <rect x="212" y="652" width="66" height="20" rx="10" fill="var(--m-side-deep)"/>
+        <rect x="482" y="652" width="66" height="20" rx="10" fill="var(--m-side-deep)"/>
+
+        <!-- main body -->
+        <rect x="152" y="136" width="430" height="522" rx="54" fill="url(#g-body)" stroke="var(--m-stroke)" stroke-width="1.5"/>
+        <path d="M198 150 H 518" stroke="#fff" stroke-opacity="0.42" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M548 192 C 565 212 568 252 568 292 V 590 C 568 614 560 631 541 642 C 552 610 553 560 552 480 V 232 C 552 212 552 200 548 192 Z" fill="#000" opacity="0.07"/>
+
+        <!-- matcha canister -->
+        <g filter="url(#f-shadow)">
+          <rect x="286" y="34" width="188" height="150" rx="32" fill="url(#g-can)"/>
+          <ellipse cx="380" cy="48" rx="82" ry="14" fill="var(--m-can-top)"/>
+          <rect x="348" y="23" width="64" height="14" rx="7" fill="var(--m-can-accent)"/>
+          <line x1="306" y1="82" x2="454" y2="82" stroke="var(--m-can-line)" stroke-width="1.2"/>
+          <text x="380" y="111" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="42" font-weight="500" fill="var(--m-can-text)" letter-spacing="-1">nagi</text>
+          <text x="380" y="128" text-anchor="middle" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="600" fill="var(--m-can-text)" opacity="0.82" letter-spacing="2">CEREMONIAL MATCHA</text>
+          <line x1="306" y1="142" x2="454" y2="142" stroke="var(--m-can-line)" stroke-width="1.2"/>
+          <text x="380" y="160" text-anchor="middle" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="7.4" font-weight="600" fill="var(--m-can-text)" opacity="0.65" letter-spacing="2.1">UJI · 30G · 15 BOWLS</text>
+        </g>
+
+        <!-- canister collar -->
+        <rect x="328" y="170" width="104" height="22" rx="9" fill="url(#g-metal)" stroke="#000" stroke-opacity="0.2" stroke-width="1"/>
+        <line x1="342" y1="176" x2="418" y2="176" stroke="#fff" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+
+        <!-- touchscreen -->
+        <rect x="218" y="196" width="300" height="140" rx="28" fill="var(--m-screen-bg)" stroke="#fff" stroke-opacity="0.12" stroke-width="1.5"/>
+        <path d="M246 201 H 430" stroke="#fff" stroke-opacity="0.13" stroke-width="1.5" stroke-linecap="round"/>
+        <text x="240" y="224" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2.2" fill="var(--m-screen-text)" opacity="0.5">NAGI ONE</text>
+        <g fill="none" stroke="var(--m-accent)" stroke-width="1.8" stroke-linecap="round" opacity="0.9">
+          <path d="M475 214 a 11 11 0 0 1 16 0"/>
+          <path d="M478.5 217.5 a 6 6 0 0 1 9 0"/>
+          <circle cx="483" cy="221.5" r="1.1" fill="var(--m-accent)" stroke="none"/>
+        </g>
+        <text x="240" y="268" font-family="Fraunces, Georgia, serif" font-size="41" font-weight="500" fill="var(--m-screen-text)" letter-spacing="-0.5">Usucha</text>
+        <text x="240" y="289" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="var(--m-screen-text)" opacity="0.62">Hot · 60 ml · 2 g</text>
+        <rect x="240" y="302" width="96" height="22" rx="11" fill="var(--m-accent)" fill-opacity="0.14"/>
+        <circle cx="252" cy="313" r="3" fill="var(--m-accent)"/>
+        <text x="260" y="317" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="var(--m-accent)">Whisking</text>
+        <circle cx="466" cy="264" r="34" fill="none" stroke="#fff" stroke-opacity="0.12" stroke-width="7"/>
+        <circle cx="466" cy="264" r="34" fill="none" stroke="var(--m-accent)" stroke-width="7" stroke-linecap="round" stroke-dasharray="164 214" transform="rotate(-90 466 264)"/>
+        <text x="466" y="269" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="21" font-weight="500" fill="var(--m-screen-text)">20s</text>
+
+        <!-- brewing niche -->
+        <rect x="198" y="358" width="340" height="258" rx="34" fill="url(#g-niche)"/>
+        <rect x="198" y="358" width="340" height="258" rx="34" fill="none" stroke="#000" stroke-opacity="0.28" stroke-width="1"/>
+        <path d="M232 360 H 504" stroke="#fff" stroke-opacity="0.1" stroke-width="1.5" stroke-linecap="round"/>
+
+        <!-- steam -->
+        <g fill="none" stroke="#f4efe2" stroke-width="2.2" stroke-linecap="round" opacity="0.14">
+          <path d="M322 470 C 310 450 332 438 320 416"/>
+          <path d="M442 468 C 454 448 432 436 444 414"/>
+        </g>
+
+        <!-- drip tray -->
+        <rect x="208" y="594" width="336" height="34" rx="14" fill="url(#g-metal)" stroke="#000" stroke-opacity="0.22" stroke-width="1"/>
+        <rect x="222" y="601" width="308" height="18" rx="8" fill="#000" fill-opacity="0.14"/>
+        <g stroke="var(--m-slat)" stroke-width="2" opacity="0.65" stroke-linecap="round">
+          <line x1="240" y1="606" x2="240" y2="615"/><line x1="264" y1="606" x2="264" y2="615"/><line x1="288" y1="606" x2="288" y2="615"/><line x1="312" y1="606" x2="312" y2="615"/><line x1="336" y1="606" x2="336" y2="615"/><line x1="360" y1="606" x2="360" y2="615"/><line x1="384" y1="606" x2="384" y2="615"/><line x1="408" y1="606" x2="408" y2="615"/><line x1="432" y1="606" x2="432" y2="615"/><line x1="456" y1="606" x2="456" y2="615"/><line x1="480" y1="606" x2="480" y2="615"/><line x1="504" y1="606" x2="504" y2="615"/><line x1="528" y1="606" x2="528" y2="615"/>
+        </g>
+
+        <!-- ceramic bowl -->
+        <ellipse cx="378" cy="587" rx="90" ry="9" fill="#000" opacity="0.24"/>
+        <path d="M280 492 C 283 548 322 588 378 593 C 434 588 473 548 476 492 Z" fill="url(#g-bowl)" stroke="#000" stroke-opacity="0.16" stroke-width="1"/>
+        <path d="M300 516 C 306 549 331 574 359 584" fill="none" stroke="#fff" stroke-opacity="0.48" stroke-width="3" stroke-linecap="round"/>
+        <ellipse cx="378" cy="492" rx="98" ry="26" fill="var(--m-bowl-inside)" stroke="#000" stroke-opacity="0.15" stroke-width="1"/>
+        <ellipse cx="378" cy="494" rx="88" ry="20" fill="url(#g-matcha)"/>
+        <path d="M322 493 C 342 483 372 487 388 493 C 406 500 432 500 448 492" fill="none" stroke="#eef5c4" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+        <path d="M352 505 C 372 499 394 502 410 507" fill="none" stroke="#eef5c4" stroke-width="2" stroke-linecap="round" opacity="0.38"/>
+        <g fill="#f3f7d8">
+          <circle cx="338" cy="488" r="3" opacity="0.8"/><circle cx="360" cy="500" r="2" opacity="0.65"/><circle cx="394" cy="485" r="2.4" opacity="0.75"/><circle cx="422" cy="497" r="3.2" opacity="0.7"/><circle cx="438" cy="487" r="1.8" opacity="0.65"/><circle cx="404" cy="505" r="1.6" opacity="0.6"/><circle cx="330" cy="499" r="1.8" opacity="0.55"/>
+        </g>
+
+        <!-- whisk head, dipping into the bowl -->
+        <g class="whisk-head">
+          <rect x="369" y="356" width="22" height="48" rx="8" fill="url(#g-metal)" stroke="#000" stroke-opacity="0.2" stroke-width="1"/>
+          <rect x="356" y="398" width="48" height="16" rx="8" fill="url(#g-metal)" stroke="#000" stroke-opacity="0.18" stroke-width="1"/>
+          <g fill="none" stroke-linecap="round">
+            <path d="M363 414 C 350 434 338 456 341 485" stroke="#c9a265" stroke-width="3"/>
+            <path d="M367 414 C 356 436 348 460 351 497" stroke="#e3c58a" stroke-width="3"/>
+            <path d="M372 414 C 365 438 360 462 362 506" stroke="#d3ae70" stroke-width="3"/>
+            <path d="M378 414 C 376 438 376 464 376 510" stroke="#ecd29a" stroke-width="3"/>
+            <path d="M384 414 C 388 438 392 462 390 506" stroke="#d3ae70" stroke-width="3"/>
+            <path d="M389 414 C 396 436 404 460 401 497" stroke="#e3c58a" stroke-width="3"/>
+            <path d="M393 414 C 406 434 418 456 415 485" stroke="#c9a265" stroke-width="3"/>
+          </g>
+          <rect x="359" y="423" width="42" height="4" rx="2" fill="#f0d7a4" opacity="0.65"/>
+        </g>
+        <g fill="none" stroke="var(--m-accent)" stroke-width="2" stroke-linecap="round" opacity="0.55" class="whisk-motion">
+          <path d="M306 440 C 296 448 294 458 298 468"/>
+          <path d="M454 440 C 464 448 466 458 462 468"/>
+        </g>
+
+        <!-- little wordmark on the chin -->
+        <g opacity="0.55">
+          <circle cx="190" cy="655" r="4" fill="var(--m-side)"/>
+          <text x="202" y="659" font-family="Fraunces, Georgia, serif" font-size="15" font-weight="500" fill="var(--m-stroke)">nagi</text>
+        </g>
+      </symbol>
+
+      <!-- UI icons -->
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5.5-13 14-14 .5 8-4.5 14-12 14"/><path d="M5 19c3-4 6.5-7 10.5-9"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5c.6 5.7 3.3 8.4 9 9-5.7.6-8.4 3.3-9 9-.6-5.7-3.3-8.4-9-9 5.7-.6 8.4-3.3 9-9Z"/></symbol>
+      <symbol id="i-whisk" viewBox="0 0 24 24"><path d="M12 2.5v7.5M9.5 10h5l2.1 4.5c1.1 2.6-1.1 5.8-4.6 5.8s-5.7-3.2-4.6-5.8L9.5 10Z"/><path d="M8.2 14.3c2.4 1.4 5.2 1.4 7.6 0M7.5 17.4c2.9 1.5 6.1 1.5 9 0"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.5-3.5L4 9M4 4v5h5M4 13a8 8 0 0 0 14.5 3.5L20 15M20 20v-5h-5"/></symbol>
+      <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0V8ZM12 17v4"/></symbol>
+      <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3.5c3.2 4 6 7 6 10.4a6 6 0 0 1-12 0c0-3.4 2.8-6.4 6-10.4Z"/></symbol>
+      <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 10v4h3l4 3.5v-11L7 10H4Z"/><path d="M15 9.5a4 4 0 0 1 0 5M17.5 7a7.5 7.5 0 0 1 0 10"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 5.7v5.8c0 4.4 2.9 7.5 7 9.5 4.1-2 7-5.1 7-9.5V5.7L12 3Z"/><path d="m9 12 2.2 2.2L15.2 10"/></symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="3"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.5 8 6 8-6"/></symbol>
+      <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M4 9.5a13 13 0 0 1 16 0M7 13a8.3 8.3 0 0 1 10 0M10 16.3a3.5 3.5 0 0 1 4 0"/><circle cx="12" cy="19" r="0.9" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-at" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 5 2.2A9 9 0 1 0 17 20.5"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ============================================================
+       ANNOUNCEMENT + HEADER
+       ============================================================ -->
+  <aside class="announcement" aria-label="Announcement">
+    <div class="container announcement-inner">
+      <p><span class="ann-dot" aria-hidden="true"></span> Now booking Q1 2027 workplace installs <span class="ann-sep" aria-hidden="true">·</span> <span class="ann-muted">Limited pilot slots each month</span></p>
+      <a href="#demo" class="ann-link">Book a demo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </aside>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="Nagi — back to top">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="16.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="84 20" transform="rotate(-48 24 24)"/>
+          <path d="M25 35c0-9 5-15.5 12.5-18-.6 9.4-5.2 16.2-12.5 18Z" fill="currentColor"/>
+          <path d="M23 35c-5.2-3.8-9.3-9.3-10-16.5 6.6 1.8 9.7 7.4 10 16.5Z" fill="currentColor" opacity=".72"/>
+        </svg>
+        <span class="logo-word">nagi</span>
+        <span class="logo-tag">workplace<br>matcha</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#why">Why matcha</a>
+        <a href="#machine">Nagi One</a>
+        <a href="#how">How it works</a>
+        <a href="#teams">For teams</a>
+        <a href="#plans">Plans</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#demo" class="btn btn-primary btn-sm">Book a demo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true">
+    <div class="container mobile-menu-top">
+      <a href="#top" class="logo mobile-logo" aria-label="Nagi — back to top">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="16.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="84 20" transform="rotate(-48 24 24)"/>
+          <path d="M25 35c0-9 5-15.5 12.5-18-.6 9.4-5.2 16.2-12.5 18Z" fill="currentColor"/>
+          <path d="M23 35c-5.2-3.8-9.3-9.3-10-16.5 6.6 1.8 9.7 7.4 10 16.5Z" fill="currentColor" opacity=".72"/>
+        </svg>
+        <span class="logo-word">nagi</span>
+      </a>
+      <button class="menu-close" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="container mobile-nav" aria-label="Mobile">
+      <a href="#why"><span>01</span> Why matcha</a>
+      <a href="#machine"><span>02</span> Nagi One</a>
+      <a href="#how"><span>03</span> How it works</a>
+      <a href="#teams"><span>04</span> For teams</a>
+      <a href="#plans"><span>05</span> Plans</a>
+      <a href="#faq"><span>06</span> FAQ</a>
+    </nav>
+    <div class="container mobile-menu-foot">
+      <a href="#demo" class="btn btn-lime btn-lg">Book a demo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="mailto:hello@nagi.work" class="mobile-mail">hello@nagi.work</a>
+      <p>Calm focus, on tap. <span aria-hidden="true">·</span> <span class="mobile-jp" lang="ja">凪</span></p>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow reveal"><span class="eyebrow-pip" aria-hidden="true"></span>The workplace matcha machine</p>
+          <h1 id="hero-title" class="reveal" style="--d: 60ms">Calm focus,<br><em>on tap.</em></h1>
+          <p class="hero-lede reveal" style="--d: 120ms">Meet <strong>Nagi One</strong> — the countertop matcha machine that replaces the 3pm coffee run with a steadier, sharper lift. Ceremonial-grade matcha, whisked fresh in 20 seconds. No jitters. No crash. No barista required.</p>
+          <div class="hero-actions reveal" style="--d: 180ms">
+            <a href="#demo" class="btn btn-primary btn-lg">Book a demo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="#machine" class="btn btn-ghost btn-lg">Meet Nagi One <svg class="icon icon-down" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <ul class="hero-points reveal" style="--d: 240ms" aria-label="Why teams choose Nagi">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No plumbing</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No barista</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No long-term lock-in</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" style="--d: 160ms">
+          <div class="hero-stage">
+            <div class="stage-arch" aria-hidden="true">
+              <span class="stage-arch-ring"></span>
+              <span class="stage-arch-dots"></span>
+              <span class="stage-arch-star stage-arch-star--one">✦</span>
+              <span class="stage-arch-star stage-arch-star--two">✦</span>
+            </div>
+
+            <svg class="machine-svg hero-machine" viewBox="0 0 760 720" role="img" aria-label="Nagi One countertop matcha machine whisking a bowl of matcha">
+              <use href="#nagi-one"/>
+            </svg>
+
+            <div class="float-pill pill-speed">
+              <span class="pill-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
+              <span><strong>20 sec</strong> freshly whisked</span>
+            </div>
+
+            <div class="rotating-badge" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="58" fill="#D8E67F"/>
+                <defs>
+                  <path id="badge-circle" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/>
+                </defs>
+                <text class="badge-text"><textPath href="#badge-circle" startOffset="0">NO JITTERS · NO CRASH · CALM FOCUS · </textPath></text>
+                <g transform="translate(60 60)">
+                  <path d="M2 18c0-12 6.5-21 17-24-.8 12.6-7 21.6-17 24Z" fill="#12291F"/>
+                  <path d="M-1 18c-7-5-12.5-12.4-13.5-22 9 2.4 13.2 10 13.5 22Z" fill="#12291F" opacity=".75"/>
+                </g>
+              </svg>
+            </div>
+
+            <div class="float-card lift-card">
+              <div class="lift-head">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span>The Nagi lift</span>
+                <span class="lift-tag">Illustrative</span>
+              </div>
+              <div class="lift-body">
+                <div class="lift-big">4–6<small>hrs</small></div>
+                <svg class="lift-spark" viewBox="0 0 150 62" role="img" aria-label="A smooth green curve holds steady while a dashed coffee curve spikes and dips">
+                  <path d="M4 48 C 22 46, 26 48, 38 46 C 56 43, 70 43, 92 44 C 112 45, 130 47, 146 48" fill="none" stroke="#4F7A31" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M4 46 C 18 20, 28 10, 40 11 C 52 12, 56 30, 66 42 C 78 52, 96 54, 112 52 C 126 51, 136 50, 146 50" fill="none" stroke="#D88954" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 6"/>
+                  <circle cx="146" cy="48" r="4.2" fill="#4F7A31" stroke="#FCFAF4" stroke-width="2"/>
+                </svg>
+              </div>
+              <p class="lift-foot">steadier focus than coffee*</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">Steady 4–6 hour lift* <svg class="icon"><use href="#i-spark"/></svg></span>
+          <span class="marquee-item">~60mg caffeine per bowl <svg class="icon"><use href="#i-spark"/></svg></span>
+          <span class="marquee-item">L-theanine for calm focus <svg class="icon"><use href="#i-spark"/></svg></span>
+          <span class="marquee-item">EGCG antioxidants <svg class="icon"><use href="#i-spark"/></svg></span>
+          <span class="marquee-item">No jitters <svg class="icon"><use href="#i-spark"/></svg></span>
+          <span class="marquee-item">No 3pm crash <svg class="icon"><use href="#i-spark"/></svg></span>
+          <span class="marquee-item">Whisked fresh in 20 seconds <svg class="icon"><use href="#i-spark"/></svg></span>
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-item">Steady 4–6 hour lift* <svg class="icon"><use href="#i-spark"/></svg></span>
+          <span class="marquee-item">~60mg caffeine per bowl <svg class="icon"><use href="#i-spark"/></svg></span>
+          <span class="marquee-item">L-theanine for calm focus <svg class="icon"><use href="#i-spark"/></svg></span>
+          <span class="marquee-item">EGCG antioxidants <svg class="icon"><use href="#i-spark"/></svg></span>
+          <span class="marquee-item">No jitters <svg class="icon"><use href="#i-spark"/></svg></span>
+          <span class="marquee-item">No 3pm crash <svg class="icon"><use href="#i-spark"/></svg></span>
+          <span class="marquee-item">Whisked fresh in 20 seconds <svg class="icon"><use href="#i-spark"/></svg></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Logo cloud -->
+    <section class="logo-cloud" aria-label="Teams Nagi is built for">
+      <div class="container logo-cloud-inner">
+        <p class="logo-cloud-label">Built for teams who think for a living</p>
+        <div class="logo-set" aria-label="Sample customer logos">
+          <span class="logo-item f-serif">Fieldwork</span>
+          <span class="logo-item f-caps">Northline</span>
+          <span class="logo-item f-italic">Common Ground</span>
+          <span class="logo-item f-sans">morrow</span>
+          <span class="logo-item f-serif">Atlas &amp; Co.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         01 — WHY MATCHA
+         ============================================================ -->
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="section-head why-head">
+          <div class="reveal">
+            <p class="eyebrow"><span class="eyebrow-num">01</span> Why matcha</p>
+            <h2>Coffee gives a spike.<br>Matcha finds a <em>stride.</em></h2>
+          </div>
+          <p class="section-lede reveal" style="--d: 100ms">Your team doesn't need more caffeine — they need better caffeine. Matcha pairs a gentle dose of caffeine with L-theanine, an amino acid studied for its role in calm focus, so the lift arrives gradually and stays with them.</p>
+        </div>
+
+        <div class="why-grid">
+          <!-- Chart card -->
+          <article class="chart-card reveal" id="chartCard" aria-labelledby="chartHeading">
+            <div class="chart-head">
+              <div>
+                <h3 id="chartHeading">Focus, hour by hour</h3>
+                <p>Illustrative energy &amp; focus curve after one serving</p>
+              </div>
+              <div class="chart-legend" aria-hidden="true">
+                <span class="legend-item"><i class="legend-line legend-line--coffee"></i>Coffee</span>
+                <span class="legend-item"><i class="legend-line legend-line--matcha"></i>Nagi matcha</span>
+              </div>
+            </div>
+
+            <div class="chart-wrap">
+              <svg class="focus-chart focus-chart--desktop" viewBox="0 0 680 356" role="img" aria-labelledby="chartTitle chartDesc">
+                <title id="chartTitle">Illustrative focus curve: coffee versus Nagi matcha over six hours</title>
+                <desc id="chartDesc">Coffee rises sharply, peaks around 45 minutes and drops into an afternoon dip. Nagi matcha rises gradually and holds a steady level from around 1.5 to 5 hours.</desc>
+                <defs>
+                  <linearGradient id="matchaArea" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#9DBD43" stop-opacity="0.36"/>
+                    <stop offset="1" stop-color="#9DBD43" stop-opacity="0"/>
+                  </linearGradient>
+                  <clipPath id="chartReveal">
+                    <rect class="chart-reveal-rect" x="58" y="34" width="592" height="282"/>
+                  </clipPath>
+                </defs>
+
+                <!-- horizontal grid -->
+                <g stroke="#12291F" stroke-opacity="0.09" stroke-dasharray="3 6">
+                  <line x1="58" y1="62" x2="650" y2="62"/>
+                  <line x1="58" y1="132" x2="650" y2="132"/>
+                  <line x1="58" y1="202" x2="650" y2="202"/>
+                  <line x1="58" y1="272" x2="650" y2="272"/>
+                </g>
+                <line x1="58" y1="310" x2="650" y2="310" stroke="#12291F" stroke-opacity="0.2"/>
+
+                <!-- y labels -->
+                <g font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2" fill="#12291F" fill-opacity="0.46">
+                  <text x="58" y="26">FOCUS &amp; CALM</text>
+                  <text x="46" y="66" text-anchor="end">sharp</text>
+                  <text x="46" y="206" text-anchor="end">steady</text>
+                  <text x="46" y="300" text-anchor="end">flat</text>
+                </g>
+
+                <!-- x labels -->
+                <g font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#12291F" fill-opacity="0.55" text-anchor="middle">
+                  <text x="58" y="330">0h</text>
+                  <text x="156.7" y="330">1h</text>
+                  <text x="255.3" y="330">2h</text>
+                  <text x="354" y="330">3h</text>
+                  <text x="452.7" y="330">4h</text>
+                  <text x="551.3" y="330">5h</text>
+                  <text x="650" y="330">6h</text>
+                </g>
+
+                <!-- steady window bracket -->
+                <g class="chart-annot chart-annot--matcha">
+                  <path d="M180 94 V86 H546 V94" fill="none" stroke="#4F7A31" stroke-width="1.4" stroke-linecap="round"/>
+                  <text x="363" y="77" text-anchor="middle" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#4F7A31">STEADY WINDOW · UP TO 6 HOURS*</text>
+                </g>
+
+                <!-- plotted curves revealed left to right -->
+                <g clip-path="url(#chartReveal)">
+                  <path d="M58 270 C 96 248, 128 208, 180 168 C 230 128, 284 118, 340 116 C 410 113, 480 112, 540 122 C 590 130, 622 142, 650 162 L 650 310 L 58 310 Z" fill="url(#matchaArea)"/>
+                  <path class="line-coffee" d="M58 270 C 80 150, 104 82, 142 76 C 180 72, 196 120, 226 172 C 255 225, 290 300, 335 310 C 390 316, 440 296, 500 288 C 560 282, 610 280, 650 278" fill="none" stroke="#D88954" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="2 9"/>
+                  <path class="line-matcha" d="M58 270 C 96 248, 128 208, 180 168 C 230 128, 284 118, 340 116 C 410 113, 480 112, 540 122 C 590 130, 622 142, 650 162" fill="none" stroke="#4F7A31" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="58" cy="270" r="5" fill="#FCFAF4" stroke="#12291F" stroke-width="2.5"/>
+                </g>
+
+                <!-- annotations -->
+                <g class="chart-annot chart-annot--coffee">
+                  <text x="142" y="52" text-anchor="middle" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#B86D3A">Quick spike</text>
+                  <path d="M142 58 V70" stroke="#B86D3A" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2 3"/>
+                  <text x="354" y="282" text-anchor="middle" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#B86D3A">The afternoon dip</text>
+                </g>
+                <g class="chart-annot chart-annot--matcha">
+                  <circle cx="650" cy="162" r="5" fill="#4F7A31" stroke="#FCFAF4" stroke-width="2"/>
+                </g>
+                <g class="chart-annot chart-annot--coffee">
+                  <circle cx="650" cy="278" r="4" fill="#D88954" stroke="#FCFAF4" stroke-width="2"/>
+                </g>
+              </svg>
+
+              <!-- Compact chart for phones, drawn with larger relative labels -->
+              <svg class="focus-chart focus-chart--mobile" viewBox="0 0 340 244" role="img" aria-labelledby="mChartTitle mChartDesc">
+                <title id="mChartTitle">Illustrative focus curve: coffee versus Nagi matcha over six hours</title>
+                <desc id="mChartDesc">Coffee spikes within the first hour and dips around three hours. Nagi matcha rises gently and holds a steady level for up to six hours.</desc>
+                <defs>
+                  <linearGradient id="mMatchaArea" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#9DBD43" stop-opacity="0.36"/>
+                    <stop offset="1" stop-color="#9DBD43" stop-opacity="0"/>
+                  </linearGradient>
+                  <clipPath id="mChartReveal">
+                    <rect class="chart-reveal-rect" x="34" y="22" width="292" height="178"/>
+                  </clipPath>
+                </defs>
+
+                <g stroke="#12291F" stroke-opacity="0.09" stroke-dasharray="2 5">
+                  <line x1="34" y1="42" x2="326" y2="42"/>
+                  <line x1="34" y1="84" x2="326" y2="84"/>
+                  <line x1="34" y1="126" x2="326" y2="126"/>
+                  <line x1="34" y1="168" x2="326" y2="168"/>
+                </g>
+                <line x1="34" y1="196" x2="326" y2="196" stroke="#12291F" stroke-opacity="0.2"/>
+                <text x="34" y="15" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.3" fill="#12291F" fill-opacity="0.46">FOCUS &amp; CALM</text>
+
+                <g font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#12291F" fill-opacity="0.6" text-anchor="middle">
+                  <text x="34" y="219">0h</text>
+                  <text x="82.7" y="219">1h</text>
+                  <text x="131.3" y="219">2h</text>
+                  <text x="180" y="219">3h</text>
+                  <text x="228.7" y="219">4h</text>
+                  <text x="277.3" y="219">5h</text>
+                  <text x="326" y="219">6h</text>
+                </g>
+
+                <g class="chart-annot chart-annot--matcha">
+                  <path d="M110 62 V56 H272 V62" fill="none" stroke="#4F7A31" stroke-width="1.3" stroke-linecap="round"/>
+                  <text x="191" y="47" text-anchor="middle" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" letter-spacing="0.6" fill="#4F7A31">STEADY WINDOW · UP TO 6H*</text>
+                </g>
+
+                <g clip-path="url(#mChartReveal)">
+                  <path d="M34 168 C 52 154, 67 134, 94 114 C 118 95, 143 89, 172 88 C 206 86.5, 242 86, 272 91 C 297 95, 312 101, 326 112 L 326 196 L 34 196 Z" fill="url(#mMatchaArea)"/>
+                  <path d="M34 168 C 44 86, 58 48, 76 47 C 93 46, 102 78, 116 108 C 132 140, 148 186, 172 192 C 198 198, 222 186, 252 181 C 281 177, 307 176, 326 175" fill="none" stroke="#D88954" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="2 7"/>
+                  <path d="M34 168 C 52 154, 67 134, 94 114 C 118 95, 143 89, 172 88 C 206 86.5, 242 86, 272 91 C 297 95, 312 101, 326 112" fill="none" stroke="#4F7A31" stroke-width="3.5" stroke-linecap="round"/>
+                  <circle cx="34" cy="168" r="4.5" fill="#FCFAF4" stroke="#12291F" stroke-width="2.2"/>
+                </g>
+
+                <g class="chart-annot chart-annot--coffee">
+                  <text x="38" y="30" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#B86D3A">Quick spike</text>
+                  <text x="238" y="168" text-anchor="middle" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#B86D3A">The afternoon dip</text>
+                </g>
+                <g class="chart-annot chart-annot--matcha">
+                  <circle cx="326" cy="112" r="4.5" fill="#4F7A31" stroke="#FCFAF4" stroke-width="2"/>
+                </g>
+                <g class="chart-annot chart-annot--coffee">
+                  <circle cx="326" cy="175" r="3.6" fill="#D88954" stroke="#FCFAF4" stroke-width="2"/>
+                </g>
+              </svg>
+            </div>
+
+            <div class="chart-foot">
+              <div class="chart-fact">
+                <span class="fact-dot fact-dot--coffee" aria-hidden="true"></span>
+                <p><strong>Coffee</strong> ~95mg caffeine, fast uptake, quicker dip.</p>
+              </div>
+              <div class="chart-fact">
+                <span class="fact-dot fact-dot--matcha" aria-hidden="true"></span>
+                <p><strong>Nagi bowl</strong> ~60mg caffeine + L-theanine, gentler curve.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Science panel -->
+          <aside class="science-panel reveal" style="--d: 120ms" aria-labelledby="scienceHeading">
+            <p class="panel-kicker"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg>The matcha difference</p>
+            <h3 id="scienceHeading">Calm alertness,<br>without the edge.</h3>
+            <p class="panel-intro">Most coffee leans on caffeine alone. A bowl of Nagi delivers roughly two-thirds the caffeine of an 8oz coffee, wrapped in naturally occurring L-theanine and antioxidant catechins.</p>
+
+            <dl class="science-stats">
+              <div class="science-stat">
+                <dt><span class="stat-num">~60<small>mg</small></span><span class="stat-label">caffeine per bowl</span></dt>
+                <dd>Enough to sharpen your attention — not enough to send your heart racing.</dd>
+              </div>
+              <div class="science-stat">
+                <dt><span class="stat-num">20–40<small>mg</small></span><span class="stat-label">L-theanine per bowl</span></dt>
+                <dd>An amino acid associated with relaxed alertness and calm focus.</dd>
+              </div>
+              <div class="science-stat">
+                <dt><span class="stat-num">4–6<small>hrs</small></span><span class="stat-label">steadier lift*</span></dt>
+                <dd>A slower climb, a longer plateau and no sharp crash to recover from.</dd>
+              </div>
+            </dl>
+
+            <p class="panel-foot"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>Whole-leaf matcha also brings EGCG antioxidants, chlorophyll and fibre. Naturally sugar-free and vegan.</p>
+          </aside>
+        </div>
+
+        <p class="micro-note why-note">*Illustrative model, not a guarantee of individual results. Caffeine and L-theanine vary by harvest and serving. Nagi is a food, not a medicine.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         02 — MEET NAGI ONE
+         ============================================================ -->
+    <section class="section machine" id="machine">
+      <span class="machine-watermark" aria-hidden="true" lang="ja">凪</span>
+      <div class="container">
+        <div class="section-head section-head--dark machine-head">
+          <div class="reveal">
+            <p class="eyebrow"><span class="eyebrow-num">02</span> Meet Nagi One</p>
+            <h2>A barista for matcha.<br><em>The size of a toaster.</em></h2>
+          </div>
+          <p class="section-lede reveal" style="--d: 100ms">Nagi One takes the old coffee machine's spot — and makes it better. It sifts, doses and whisks a bowl to order in 20 seconds, hot or iced, then rinses itself clean. All your team does is tap.</p>
+        </div>
+
+        <div class="machine-showcase">
+          <div class="machine-stage-wrap reveal">
+            <div class="machine-stage">
+              <span class="stage-sun" aria-hidden="true"></span>
+              <span class="stage-grid" aria-hidden="true"></span>
+
+              <svg class="machine-svg showcase-machine" viewBox="0 0 760 720" role="img" aria-label="Nagi One countertop matcha machine with a sealed matcha tin on top, a touchscreen showing Usucha, and a ceramic bowl of matcha being whisked">
+                <use href="#nagi-one"/>
+              </svg>
+
+              <div class="stage-tag stage-tag--top"><span class="tag-dot" aria-hidden="true"></span>No plumbing needed</div>
+              <div class="stage-tag stage-tag--side"><svg class="icon" aria-hidden="true"><use href="#i-volume"/></svg>41 dB · whisper quiet</div>
+
+              <div class="finish-picker" role="group" aria-label="Choose a finish for Nagi One">
+                <span class="finish-label">Finish</span>
+                <button class="finish-btn is-active" type="button" data-finish="oat" aria-pressed="true"><span class="swatch swatch--oat" aria-hidden="true"></span>Oat</button>
+                <button class="finish-btn" type="button" data-finish="forest" aria-pressed="false"><span class="swatch swatch--forest" aria-hidden="true"></span>Forest</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="machine-features">
+            <div class="feature reveal">
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-whisk"/></svg></span>
+              <div>
+                <h3>20-second fresh whisk</h3>
+                <p>A magnetic bamboo-style whisk froths every bowl to order. No clumps, no shaking, no barista.</p>
+              </div>
+            </div>
+            <div class="feature reveal" style="--d: 70ms">
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></span>
+              <div>
+                <h3>One tap, three moods</h3>
+                <p>Usucha, a concentrated latte shot or iced. Strength and temperature are yours to tune.</p>
+              </div>
+            </div>
+            <div class="feature reveal" style="--d: 140ms">
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg></span>
+              <div>
+                <h3>Rinses itself clean</h3>
+                <p>A 10-second flush after every bowl, then a deep clean each night. No mess to hand over to facilities.</p>
+              </div>
+            </div>
+            <div class="feature reveal" style="--d: 210ms">
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-plug"/></svg></span>
+              <div>
+                <h3>No plumbing. No drama.</h3>
+                <p>A 2.5L water tank, a standard plug and a 30 × 36cm footprint. If you can fit a toaster, you can fit Nagi One.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <dl class="spec-bar reveal" aria-label="Nagi One specifications">
+          <div class="spec"><dt>Footprint</dt><dd>30 × 36cm</dd></div>
+          <div class="spec"><dt>Water</dt><dd>2.5L tank</dd></div>
+          <div class="spec"><dt>Noise</dt><dd>41 dB</dd></div>
+          <div class="spec"><dt>Warranty</dt><dd>2 years</dd></div>
+          <div class="spec"><dt>Dashboard</dt><dd>Wi-Fi + live usage</dd></div>
+        </dl>
+
+        <div class="drinks">
+          <div class="drinks-head reveal">
+            <h3>One machine. Three ways to reset.</h3>
+            <p>Every serve starts with 2g of ceremonial matcha. Pick your mood, press, breathe.</p>
+          </div>
+          <div class="drink-grid">
+            <article class="drink-card reveal">
+              <img src="assets/images/drink-usucha.webp" width="960" height="720" loading="lazy" alt="A bowl of vibrant green matcha with a fine foam">
+              <div class="drink-scrim" aria-hidden="true"></div>
+              <span class="drink-time"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>20 sec</span>
+              <div class="drink-copy">
+                <span class="drink-num">01 — Hot</span>
+                <h4>Usucha</h4>
+                <p>Pure, frothy, clean. The purist's reset.</p>
+              </div>
+            </article>
+            <article class="drink-card reveal" style="--d: 80ms">
+              <img src="assets/images/drink-iced.webp" width="960" height="720" loading="lazy" alt="An iced matcha latte, a small bowl of matcha and a sweet treat on a wooden board">
+              <div class="drink-scrim" aria-hidden="true"></div>
+              <span class="drink-time"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>25 sec</span>
+              <div class="drink-copy">
+                <span class="drink-num">02 — Iced</span>
+                <h4>Iced matcha</h4>
+                <p>Bright, layered and made for warm afternoons.</p>
+              </div>
+            </article>
+            <article class="drink-card reveal" style="--d: 160ms">
+              <img src="assets/images/drink-latte.webp" width="960" height="720" loading="lazy" alt="A top-down view of a matcha latte with delicate latte art">
+              <div class="drink-scrim" aria-hidden="true"></div>
+              <span class="drink-time"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>25 sec</span>
+              <div class="drink-copy">
+                <span class="drink-num">03 — Latte</span>
+                <h4>Matcha latte</h4>
+                <p>A concentrated shot, topped with your milk of choice.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         03 — HOW IT WORKS
+         ============================================================ -->
+    <section class="section how" id="how">
+      <div class="container">
+        <div class="section-head">
+          <div class="reveal">
+            <p class="eyebrow"><span class="eyebrow-num">03</span> How it works</p>
+            <h2>You pick the counter.<br><em>We handle the rest.</em></h2>
+          </div>
+          <p class="section-lede reveal" style="--d: 100ms">A dedicated launch lead gets your team from “interested” to “who's making the next bowl?” in about a week. No facilities project, no training day, no fuss.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step-card reveal" style="--d: 0ms">
+            <div class="step-top">
+              <span class="step-num">01</span>
+              <span class="step-tag">Day 0</span>
+            </div>
+            <span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></span>
+            <h3>We size your plan.</h3>
+            <p>Tell us how many matcha drinkers you have and what your kitchen looks like. We'll recommend a plan and send a tailored quote within one business day.</p>
+            <ul class="step-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>15-minute walkthrough</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Tailored quote in 1 business day</li>
+            </ul>
+          </article>
+
+          <article class="step-card step-card--sage reveal" style="--d: 90ms">
+            <div class="step-top">
+              <span class="step-num">02</span>
+              <span class="step-tag">Week 1</span>
+            </div>
+            <span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-plug"/></svg></span>
+            <h3>We install and train.</h3>
+            <p>Nagi One arrives pre-configured. We place it, pour the first bowl and show your team the two-button ritual. Packaging leaves with us.</p>
+            <ul class="step-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Plug-in setup, no plumbing</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Team tasting included</li>
+            </ul>
+          </article>
+
+          <article class="step-card step-card--dark reveal" style="--d: 180ms">
+            <div class="step-top">
+              <span class="step-num">03</span>
+              <span class="step-tag">Ongoing</span>
+            </div>
+            <span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg></span>
+            <h3>We keep the matcha flowing.</h3>
+            <p>Sealed tins of ceremonial Uji matcha — shade-grown and stone-milled — arrive before you run low, with filters, servicing and a live usage dashboard included.</p>
+            <ul class="step-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Auto-refills before you run out</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Service &amp; filters included</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="pilot-strip reveal">
+          <div class="pilot-copy">
+            <span class="pilot-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
+            <p><strong>Try it for 30 days.</strong> If your team doesn't love it, we'll collect Nagi One and refund your first month.</p>
+          </div>
+          <a href="#plans" class="text-link text-link--dark">See plans <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         04 — FOR TEAMS / TESTIMONIALS
+         ============================================================ -->
+    <section class="section teams" id="teams">
+      <div class="container">
+        <div class="section-head">
+          <div class="reveal">
+            <p class="eyebrow"><span class="eyebrow-num">04</span> In the wild</p>
+            <h2>The room feels<br><em>different.</em></h2>
+          </div>
+          <div class="teams-head-right reveal" style="--d: 100ms">
+            <div class="rating-line" aria-label="Rated 4.9 out of 5 by pilot teams">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span><strong>4.9 / 5</strong> from 120+ workplace pilots*</span>
+            </div>
+            <p class="section-lede">The coffee machine had a good run. Here's what happens when teams trade the spike for a stride — and a perk that gets used every single day.</p>
+          </div>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="quote-card quote-main reveal">
+            <div>
+              <div class="quote-top">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="verified"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Verified pilot team</span>
+              </div>
+              <blockquote>“We swapped the espresso machine for Nagi One in January. The 3pm slump is noticeably quieter — and nobody's booking a coffee run before a client call.”</blockquote>
+            </div>
+            <footer class="quote-author">
+              <span class="avatar avatar--clay" aria-hidden="true">LO</span>
+              <div><strong>Lena Ortiz</strong><span>Head of People, Fieldwork Studio</span></div>
+            </footer>
+          </article>
+
+          <figure class="team-photo reveal" style="--d: 100ms">
+            <img src="assets/images/team.webp" width="1400" height="934" loading="lazy" alt="A team working together around a long wooden table in a bright, plant-filled studio">
+            <span class="photo-chip"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>Fieldwork Studio · 32 people</span>
+            <figcaption>A Tuesday afternoon at Fieldwork Studio.</figcaption>
+          </figure>
+
+          <article class="quote-card quote-dark reveal">
+            <div>
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <blockquote>“The first thing I noticed was what wasn't there: no racing heart, no edge. Just a clean on-switch that stays on through my morning deep-work block.”</blockquote>
+            </div>
+            <footer class="quote-author">
+              <span class="avatar avatar--lime" aria-hidden="true">DK</span>
+              <div><strong>Daniel K.</strong><span>Product designer, Northline</span></div>
+            </footer>
+          </article>
+
+          <article class="quote-card quote-lime reveal" style="--d: 90ms">
+            <div>
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <blockquote>“It's the first perk we've actually used every day. The tins turn up on their own, and I've never had to call anyone about a leak. Ever.”</blockquote>
+            </div>
+            <footer class="quote-author">
+              <span class="avatar avatar--ink" aria-hidden="true">PS</span>
+              <div><strong>Priya Shah</strong><span>Studio Manager, Common Ground</span></div>
+            </footer>
+          </article>
+        </div>
+
+        <p class="micro-note teams-note">*Sample customer stories and ratings are illustrative for this prototype.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         05 — PLANS
+         ============================================================ -->
+    <section class="section plans" id="plans">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <div class="reveal">
+            <p class="eyebrow"><span class="eyebrow-num">05</span> Plans</p>
+            <h2>One monthly plan.<br><em>Machine included.</em></h2>
+            <p class="section-lede">No capex, no coffee-bean maths. Every plan includes Nagi One, installation, servicing, sealed matcha tins and your usage dashboard. Pick the size that fits your daily matcha drinkers.</p>
+          </div>
+
+          <div class="billing-toggle reveal" style="--d: 80ms" role="group" aria-label="Billing period">
+            <button type="button" class="billing-btn is-active" data-billing="monthly" aria-pressed="true">Monthly</button>
+            <button type="button" class="billing-btn" data-billing="annual" aria-pressed="false">Annual <span class="save-pill">save 10%</span></button>
+          </div>
+        </div>
+
+        <!-- Plan finder -->
+        <div class="plan-finder reveal">
+          <div class="finder-left">
+            <label class="finder-label" for="teamSlider">How many daily matcha drinkers on your team?</label>
+            <div class="finder-value"><output id="teamCount" for="teamSlider">24</output><span>people</span></div>
+            <input type="range" id="teamSlider" class="team-slider" min="5" max="80" step="1" value="24" aria-describedby="finderResult">
+            <div class="range-ends" aria-hidden="true"><span>5</span><span>80+</span></div>
+          </div>
+          <div class="finder-right" id="finderResult" aria-live="polite">
+            <span class="finder-rec-label"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>We recommend</span>
+            <h3 id="recName">The Studio</h3>
+            <p id="recCopy">$799/mo with 300 ceremonial bowls included — about $2.66 per bowl.</p>
+            <span class="finder-meta" id="recMeta">For 16–50 daily drinkers · Most popular</span>
+          </div>
+        </div>
+
+        <!-- Pricing cards -->
+        <div class="plan-grid">
+          <article class="plan-card reveal" data-plan="corner" style="--d: 0ms">
+            <span class="rec-chip">Recommended for 24 drinkers</span>
+            <div class="plan-head">
+              <div>
+                <h3 class="plan-name">The Corner</h3>
+                <p class="plan-for">For small teams finding their ritual.</p>
+              </div>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount" data-monthly="$349" data-annual="$314">$349</span><span class="price-period">/mo</span>
+            </div>
+            <p class="plan-billing" data-monthly="Billed monthly · up to 15 daily drinkers" data-annual="Billed annually · save 10%">Billed monthly · up to 15 daily drinkers</p>
+            <a href="#demo" class="btn plan-cta btn-outline" data-plan="corner">Start with The Corner <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <ul class="plan-features">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Nagi One machine + installation</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>100 ceremonial bowls per month</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Self-rinse + monthly service</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Auto-refills + usage dashboard</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>30-day pilot included</li>
+            </ul>
+            <p class="plan-extra">Extra bowls $2.75 each</p>
+          </article>
+
+          <article class="plan-card plan-card--featured reveal" data-plan="studio" style="--d: 90ms">
+            <span class="rec-chip">Recommended for 24 drinkers</span>
+            <div class="plan-head">
+              <div>
+                <h3 class="plan-name">The Studio</h3>
+                <p class="plan-for">For busy floors with a 3pm habit.</p>
+              </div>
+              <span class="plan-flag">Most popular</span>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount" data-monthly="$799" data-annual="$719">$799</span><span class="price-period">/mo</span>
+            </div>
+            <p class="plan-billing" data-monthly="Billed monthly · 16–50 daily drinkers" data-annual="Billed annually · save 10%">Billed monthly · 16–50 daily drinkers</p>
+            <a href="#demo" class="btn plan-cta btn-lime" data-plan="studio">Choose The Studio <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <ul class="plan-features">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Everything in The Corner</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>300 ceremonial bowls per month</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Priority next-day service</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Dedicated launch lead</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>30-day pilot included</li>
+            </ul>
+            <p class="plan-extra">Extra bowls $2.25 each</p>
+          </article>
+
+          <article class="plan-card reveal" data-plan="campus" style="--d: 180ms">
+            <span class="rec-chip">Recommended for 24 drinkers</span>
+            <div class="plan-head">
+              <div>
+                <h3 class="plan-name">The Campus</h3>
+                <p class="plan-for">For multi-floor teams and big rooms.</p>
+              </div>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount" data-monthly="Custom" data-annual="Custom">Custom</span>
+            </div>
+            <p class="plan-billing" data-monthly="Tailored to your floors &amp; headcount" data-annual="Tailored to your floors &amp; headcount">Tailored to your floors &amp; headcount</p>
+            <a href="#demo" class="btn plan-cta btn-outline" data-plan="campus">Talk to us <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <ul class="plan-features">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Multi-machine plan + site survey</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Volume pricing from $2.00 / bowl</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Dedicated rollout manager</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Consolidated billing + reporting</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>30-day pilot included</li>
+            </ul>
+            <p class="plan-extra">Built around 50+ daily drinkers</p>
+          </article>
+        </div>
+
+        <div class="plans-foot reveal">
+          <p><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span><strong>Every plan starts with a 30-day pilot.</strong> Love it and your first month counts. If not, we'll collect Nagi One and refund your first month.</span></p>
+          <p class="plans-terms">Prices exclude tax · Rolling after pilot · 30 days' notice to pause or cancel</p>
+        </div>
+        <p class="micro-note plans-note">Pricing, inclusions and plan names are illustrative for this prototype.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         06 — FAQ
+         ============================================================ -->
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <div class="reveal">
+            <p class="eyebrow"><span class="eyebrow-num">06</span> Questions</p>
+            <h2>Good questions.<br><em>Straight answers.</em></h2>
+            <p class="section-lede">Everything you might ask before swapping the coffee machine for something a little calmer.</p>
+          </div>
+          <div class="faq-help reveal" style="--d: 100ms">
+            <p>Still curious?</p>
+            <a href="#demo" class="text-link text-link--dark">Book a 15-minute demo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <span>or email <a href="mailto:hello@nagi.work">hello@nagi.work</a></span>
+          </div>
+        </div>
+
+        <div class="faq-list reveal" style="--d: 80ms">
+          <div class="faq-item is-open">
+            <h3><button class="faq-q" type="button" id="faq-q1" aria-expanded="true" aria-controls="faq-a1"><span>How is this different from an office coffee machine?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div class="faq-a-inner"><p>Same idea, gentler lift. Nagi One sits on the counter, needs no plumbing and makes a fresh bowl at the tap of a button. The difference is what's in the cup: about 60mg of caffeine paired with naturally occurring L-theanine, for steady focus without the spike-and-dip.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-q" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2"><span>How much caffeine is in a bowl of Nagi matcha?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div class="faq-a-inner"><p>About 60mg per 2g serving — roughly two-thirds of an 8oz brewed coffee. Because matcha also contains L-theanine, many people find the lift feels calmer and longer-lasting. It is still caffeine, so we suggest two to three bowls a day at most, and not too close to bedtime.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-q" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3"><span>Do we need plumbing or a barista?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div class="faq-a-inner"><p>Neither. Nagi One plugs into a standard socket and holds a 2.5L water tank. It sifts, doses and whisks by itself in 20 seconds, then rinses clean. There's no steam wand, no milk plumbing and no training required.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-q" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4"><span>What about milk and other drinks?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div class="faq-a-inner"><p>The machine whisks water and matcha; your team tops a latte or iced drink with dairy or a milk alternative from the fridge. Oat, soy and barista blends all work beautifully. The iced preset makes a concentrated shot designed to pour straight over ice and cold milk.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-q" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5"><span>Who supplies the matcha?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div class="faq-a-inner"><p>We do. Sealed 30g tins of ceremonial-grade Uji matcha arrive automatically based on your usage, so the powder stays fresh and you never run out mid-morning. The tins are recyclable and Nagi One tells us — and you — when you're running low.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-q" type="button" id="faq-q6" aria-expanded="false" aria-controls="faq-a6"><span>Can we try it before committing to a long contract?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6"><div class="faq-a-inner"><p>Yes. Every plan starts with a 30-day pilot. If your team doesn't use it, we'll collect the machine and refund your first month. After the pilot, plans are rolling — pause or cancel with 30 days' notice.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-q" type="button" id="faq-q7" aria-expanded="false" aria-controls="faq-a7"><span>Will it fit in our kitchen?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7"><div class="faq-a-inner"><p>Nagi One is 30cm wide, 36cm deep and 40cm tall — about the size of a toaster — and weighs 8.5kg. It runs at around 41dB, quieter than a normal conversation. You'll need one standard socket and a clear patch of counter.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-q" type="button" id="faq-q8" aria-expanded="false" aria-controls="faq-a8"><span>What if we already have a coffee machine?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a8" role="region" aria-labelledby="faq-q8"><div class="faq-a-inner"><p>Keep it. Most teams run Nagi One alongside espresso for the first month, then find the afternoon crowd quietly drifts to matcha. If you'd rather make a clean swap, we'll help you plan the handover (and we won't make it awkward).</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DEMO / CTA
+         ============================================================ -->
+    <section class="demo" id="demo">
+      <span class="demo-watermark" aria-hidden="true" lang="ja">凪</span>
+      <div class="container demo-grid">
+        <div class="demo-copy">
+          <p class="eyebrow eyebrow--light reveal"><span class="eyebrow-num">07</span> Book a demo</p>
+          <h2 class="reveal" style="--d: 60ms">Give your team a calmer kind of <em>energy.</em></h2>
+          <p class="demo-lede reveal" style="--d: 120ms">See Nagi One in action, taste the difference and get a plan sized to your team. No slides, no pressure — just a 15-minute walkthrough and a quote within one business day.</p>
+
+          <ul class="demo-points reveal" style="--d: 180ms">
+            <li><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><div><strong>15 minutes, on your calendar</strong><p>A video walkthrough or an in-person tasting at your office.</p></div></li>
+            <li><span><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></span><div><strong>A plan built around your team</strong><p>We'll size your matcha drinkers and send a tailored pilot proposal within 24 hours.</p></div></li>
+            <li><span><svg class="icon" aria-hidden="true"><use href="#i-plug"/></svg></span><div><strong>Installed in about a week</strong><p>Typical install within 7 days of go-ahead. No plumbing, no downtime.</p></div></li>
+          </ul>
+
+          <div class="demo-contact reveal" style="--d: 240ms">
+            <span>Prefer to type?</span>
+            <a href="mailto:hello@nagi.work" class="demo-mail"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>hello@nagi.work</a>
+          </div>
+        </div>
+
+        <div class="form-card reveal" style="--d: 140ms">
+          <form id="demoForm" novalidate>
+            <div class="form-head">
+              <h3>Book your demo</h3>
+              <p>Takes about 30 seconds. We'll reply within one business day.</p>
+            </div>
+
+            <div class="form-row form-row--two">
+              <div class="field">
+                <label for="firstName">First name</label>
+                <input type="text" id="firstName" name="firstName" autocomplete="given-name" placeholder="Alex" required>
+              </div>
+              <div class="field">
+                <label for="company">Company</label>
+                <input type="text" id="company" name="company" autocomplete="organization" placeholder="Fieldwork Studio" required>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="workEmail">Work email</label>
+              <input type="email" id="workEmail" name="workEmail" autocomplete="email" inputmode="email" placeholder="alex@company.com" required>
+            </div>
+
+            <div class="form-row form-row--two">
+              <div class="field">
+                <label for="teamSize">Team size</label>
+                <div class="select-wrap">
+                  <select id="teamSize" name="teamSize" required>
+                    <option value="" disabled selected>Select one</option>
+                    <option value="1-15">1–15 people</option>
+                    <option value="16-50">16–50 people</option>
+                    <option value="51-200">51–200 people</option>
+                    <option value="200+">200+ people</option>
+                  </select>
+                  <svg class="select-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </div>
+              </div>
+              <div class="field">
+                <label for="plan">I'm interested in</label>
+                <div class="select-wrap">
+                  <select id="plan" name="plan">
+                    <option value="not-sure" selected>Not sure yet</option>
+                    <option value="corner">The Corner (up to 15)</option>
+                    <option value="studio">The Studio (16–50)</option>
+                    <option value="campus">The Campus (50+)</option>
+                  </select>
+                  <svg class="select-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">Anything we should know? <span class="optional">Optional</span></label>
+              <textarea id="message" name="message" rows="3" placeholder="e.g. We're a 40-person studio with a coffee machine we'd love to replace…"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg form-submit">Book my demo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <p class="form-privacy"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>Prototype only — this form doesn't send or store your details.</p>
+          </form>
+
+          <div class="form-success" id="formSuccess" hidden role="status" aria-live="polite">
+            <span class="success-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
+            <p class="success-kicker">Request received</p>
+            <h3 id="successHeading" tabindex="-1">Lovely, <span id="successName">friend</span>. Let's get your team steeping.</h3>
+            <p class="success-copy">We'll reply from <strong>hello@nagi.work</strong> within one business day with a calendar link and a plan sized to your team.</p>
+            <div class="success-recap" id="successRecap" aria-hidden="true"></div>
+            <p class="form-privacy"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>Prototype only — no data was sent or stored.</p>
+            <button type="button" class="btn btn-outline" id="resetFormBtn">Back to form</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#top" class="logo logo--footer" aria-label="Nagi — back to top">
+            <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="24" cy="24" r="16.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="84 20" transform="rotate(-48 24 24)"/>
+              <path d="M25 35c0-9 5-15.5 12.5-18-.6 9.4-5.2 16.2-12.5 18Z" fill="currentColor"/>
+              <path d="M23 35c-5.2-3.8-9.3-9.3-10-16.5 6.6 1.8 9.7 7.4 10 16.5Z" fill="currentColor" opacity=".72"/>
+            </svg>
+            <span class="logo-word">nagi</span>
+          </a>
+          <p>Calm focus, on tap. The workplace matcha machine for teams who'd rather think clearly than caffeinate harder.</p>
+          <a href="mailto:hello@nagi.work" class="footer-mail"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>hello@nagi.work</a>
+        </div>
+
+        <nav class="footer-col" aria-label="Explore">
+          <h4>Explore</h4>
+          <a href="#why">Why matcha</a>
+          <a href="#machine">Nagi One</a>
+          <a href="#how">How it works</a>
+          <a href="#teams">For teams</a>
+          <a href="#plans">Plans</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="More">
+          <h4>More</h4>
+          <a href="#faq">FAQ</a>
+          <a href="#demo">Book a demo</a>
+          <a href="#plans">Compare plans</a>
+          <a href="#why">The science</a>
+        </nav>
+
+        <div class="footer-cta">
+          <p class="footer-cta-kicker">Ready when you are</p>
+          <p class="footer-cta-title">Bring Nagi to your office.</p>
+          <a href="#demo" class="btn btn-lime">Book a demo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer">
+        <p><strong>Prototype notice.</strong> This is a concept website for demonstration only. Nagi One, pricing, availability, customer stories, ratings and performance figures are illustrative — not real offers, tests or endorsements. Nagi is a food, not a medicine; nothing here is medical advice. Photography via Unsplash.</p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Nagi Workplace Ltd. Concept prototype.</p>
+        <p class="footer-made">Steeped slowly. Built thoughtfully. <span aria-hidden="true">·</span> <span lang="ja">凪</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
